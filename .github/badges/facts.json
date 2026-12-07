@@ -2,7 +2,7 @@
   "schema": "2.2",
   "schema_of": "договор фактов семьи ArtVsMark/Engineering-Pipeline-Mechanisms — export/facts/facts-contract.md",
   "repo": "ArtVsMark/Engineering-Progress-Ledger",
-  "generated_at": "2026-11-30T17:25:11+00:00",
+  "generated_at": "2026-12-07T17:30:52+00:00",
   "commit": "a50204c9de93cb3680a4ffabe1579648dffab3e4",
   "ci": {
     "workflow": "ci.yml"
