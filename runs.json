@@ -2,7 +2,7 @@
   "_": "Ряд прогонов конвейера: день → прогон → числа. Ведёт scripts/runs_series.py.",
   "window_days": 90,
   "recount_days": 3,
-  "updated": "2026-12-12T19:29:05+00:00",
+  "updated": "2026-12-13T18:58:38+00:00",
   "days": {
     "2026-10-29": {
       "runs": {
@@ -7197,6 +7197,94 @@
     },
     "2026-12-12": {
       "runs": {
+        "verify-queue": {
+          "runs": 4,
+          "red": 0,
+          "cancelled": 0,
+          "seconds": 60,
+          "timed": 4,
+          "red_jobs": {},
+          "red_steps": {},
+          "red_marks": {},
+          "red_whose": {}
+        },
+        "work-plan": {
+          "runs": 4,
+          "red": 0,
+          "cancelled": 0,
+          "seconds": 99,
+          "timed": 4,
+          "red_jobs": {},
+          "red_steps": {},
+          "red_marks": {},
+          "red_whose": {}
+        },
+        "automerge": {
+          "runs": 2,
+          "red": 0,
+          "cancelled": 0,
+          "seconds": 39,
+          "timed": 2,
+          "red_jobs": {},
+          "red_steps": {},
+          "red_marks": {},
+          "red_whose": {}
+        },
+        "review": {
+          "runs": 2,
+          "red": 0,
+          "cancelled": 0,
+          "seconds": 121,
+          "timed": 2,
+          "red_jobs": {},
+          "red_steps": {},
+          "red_marks": {},
+          "red_whose": {}
+        },
+        "drift": {
+          "runs": 2,
+          "red": 0,
+          "cancelled": 0,
+          "seconds": 41,
+          "timed": 2,
+          "red_jobs": {},
+          "red_steps": {},
+          "red_marks": {},
+          "red_whose": {}
+        },
+        "main-red": {
+          "runs": 1,
+          "red": 0,
+          "cancelled": 0,
+          "seconds": 54,
+          "timed": 1,
+          "red_jobs": {},
+          "red_steps": {},
+          "red_marks": {},
+          "red_whose": {}
+        },
+        "deps-intercept": {
+          "runs": 1,
+          "red": 0,
+          "cancelled": 0,
+          "seconds": 14,
+          "timed": 1,
+          "red_jobs": {},
+          "red_steps": {},
+          "red_marks": {},
+          "red_whose": {}
+        },
+        "runs-series": {
+          "runs": 1,
+          "red": 0,
+          "cancelled": 0,
+          "seconds": 15,
+          "timed": 1,
+          "red_jobs": {},
+          "red_steps": {},
+          "red_marks": {},
+          "red_whose": {}
+        },
         "task-items": {
           "runs": 1,
           "red": 0,
@@ -7213,50 +7301,6 @@
           "red": 0,
           "cancelled": 0,
           "seconds": 15,
-          "timed": 1,
-          "red_jobs": {},
-          "red_steps": {},
-          "red_marks": {},
-          "red_whose": {}
-        },
-        "verify-queue": {
-          "runs": 2,
-          "red": 0,
-          "cancelled": 0,
-          "seconds": 32,
-          "timed": 2,
-          "red_jobs": {},
-          "red_steps": {},
-          "red_marks": {},
-          "red_whose": {}
-        },
-        "work-plan": {
-          "runs": 2,
-          "red": 0,
-          "cancelled": 0,
-          "seconds": 49,
-          "timed": 2,
-          "red_jobs": {},
-          "red_steps": {},
-          "red_marks": {},
-          "red_whose": {}
-        },
-        "automerge": {
-          "runs": 1,
-          "red": 0,
-          "cancelled": 0,
-          "seconds": 16,
-          "timed": 1,
-          "red_jobs": {},
-          "red_steps": {},
-          "red_marks": {},
-          "red_whose": {}
-        },
-        "review": {
-          "runs": 1,
-          "red": 0,
-          "cancelled": 0,
-          "seconds": 54,
           "timed": 1,
           "red_jobs": {},
           "red_steps": {},
@@ -7295,13 +7339,28 @@
           "red_steps": {},
           "red_marks": {},
           "red_whose": {}
-        },
-        "drift": {
+        }
+      }
+    },
+    "2026-12-13": {
+      "runs": {
+        "task-items": {
           "runs": 1,
           "red": 0,
           "cancelled": 0,
-          "seconds": 15,
+          "seconds": 20,
           "timed": 1,
+          "red_jobs": {},
+          "red_steps": {},
+          "red_marks": {},
+          "red_whose": {}
+        },
+        "hail": {
+          "runs": 2,
+          "red": 0,
+          "cancelled": 0,
+          "seconds": 35,
+          "timed": 2,
           "red_jobs": {},
           "red_steps": {},
           "red_marks": {},
