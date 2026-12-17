@@ -2,7 +2,7 @@
   "_": "Ряд прогонов конвейера: день → прогон → числа. Ведёт scripts/runs_series.py.",
   "window_days": 90,
   "recount_days": 3,
-  "updated": "2026-12-16T15:17:29+00:00",
+  "updated": "2026-12-17T10:53:42+00:00",
   "days": {
     "2026-10-29": {
       "runs": {
@@ -7725,45 +7725,100 @@
     },
     "2026-12-16": {
       "runs": {
-        "task-items": {
-          "runs": 1,
+        "main-red": {
+          "runs": 3,
           "red": 0,
           "cancelled": 0,
-          "seconds": 27,
-          "timed": 1,
+          "seconds": 163,
+          "timed": 3,
+          "red_jobs": {},
+          "red_steps": {},
+          "red_marks": {},
+          "red_whose": {}
+        },
+        "deps-intercept": {
+          "runs": 3,
+          "red": 0,
+          "cancelled": 0,
+          "seconds": 80,
+          "timed": 3,
           "red_jobs": {},
           "red_steps": {},
           "red_marks": {},
           "red_whose": {}
         },
         "hail": {
-          "runs": 1,
+          "runs": 2,
           "red": 0,
           "cancelled": 0,
-          "seconds": 31,
-          "timed": 1,
+          "seconds": 47,
+          "timed": 2,
+          "red_jobs": {},
+          "red_steps": {},
+          "red_marks": {},
+          "red_whose": {}
+        },
+        "verify-queue": {
+          "runs": 3,
+          "red": 0,
+          "cancelled": 0,
+          "seconds": 51,
+          "timed": 3,
           "red_jobs": {},
           "red_steps": {},
           "red_marks": {},
           "red_whose": {}
         },
         "automerge": {
-          "runs": 1,
+          "runs": 2,
           "red": 0,
           "cancelled": 0,
-          "seconds": 17,
-          "timed": 1,
+          "seconds": 35,
+          "timed": 2,
           "red_jobs": {},
           "red_steps": {},
           "red_marks": {},
           "red_whose": {}
         },
         "work-plan": {
+          "runs": 4,
+          "red": 0,
+          "cancelled": 0,
+          "seconds": 97,
+          "timed": 4,
+          "red_jobs": {},
+          "red_steps": {},
+          "red_marks": {},
+          "red_whose": {}
+        },
+        "drift": {
           "runs": 2,
           "red": 0,
           "cancelled": 0,
-          "seconds": 48,
+          "seconds": 37,
           "timed": 2,
+          "red_jobs": {},
+          "red_steps": {},
+          "red_marks": {},
+          "red_whose": {}
+        },
+        "runs-series": {
+          "runs": 2,
+          "red": 0,
+          "cancelled": 0,
+          "seconds": 35,
+          "timed": 2,
+          "red_jobs": {},
+          "red_steps": {},
+          "red_marks": {},
+          "red_whose": {}
+        },
+        "task-items": {
+          "runs": 1,
+          "red": 0,
+          "cancelled": 0,
+          "seconds": 27,
+          "timed": 1,
           "red_jobs": {},
           "red_steps": {},
           "red_marks": {},
@@ -7813,39 +7868,6 @@
           "red_marks": {},
           "red_whose": {}
         },
-        "verify-queue": {
-          "runs": 1,
-          "red": 0,
-          "cancelled": 0,
-          "seconds": 22,
-          "timed": 1,
-          "red_jobs": {},
-          "red_steps": {},
-          "red_marks": {},
-          "red_whose": {}
-        },
-        "drift": {
-          "runs": 1,
-          "red": 0,
-          "cancelled": 0,
-          "seconds": 17,
-          "timed": 1,
-          "red_jobs": {},
-          "red_steps": {},
-          "red_marks": {},
-          "red_whose": {}
-        },
-        "main-red": {
-          "runs": 1,
-          "red": 0,
-          "cancelled": 0,
-          "seconds": 54,
-          "timed": 1,
-          "red_jobs": {},
-          "red_steps": {},
-          "red_marks": {},
-          "red_whose": {}
-        },
         "github_actions in /. - Update #1793755942": {
           "runs": 1,
           "red": 0,
@@ -7856,23 +7878,38 @@
           "red_steps": {},
           "red_marks": {},
           "red_whose": {}
-        },
-        "deps-intercept": {
+        }
+      }
+    },
+    "2026-12-17": {
+      "runs": {
+        "task-items": {
           "runs": 1,
           "red": 0,
           "cancelled": 0,
-          "seconds": 17,
+          "seconds": 21,
           "timed": 1,
           "red_jobs": {},
           "red_steps": {},
           "red_marks": {},
           "red_whose": {}
         },
-        "runs-series": {
+        "hail": {
+          "runs": 2,
+          "red": 0,
+          "cancelled": 0,
+          "seconds": 37,
+          "timed": 2,
+          "red_jobs": {},
+          "red_steps": {},
+          "red_marks": {},
+          "red_whose": {}
+        },
+        "github_actions in /. - Update #1796833246": {
           "runs": 1,
           "red": 0,
           "cancelled": 0,
-          "seconds": 19,
+          "seconds": 48,
           "timed": 1,
           "red_jobs": {},
           "red_steps": {},
